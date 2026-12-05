@@ -2,7 +2,7 @@
 
 **Candidate Name:** Chitranshi Singhal
 **Institution & Roll Identifier:** [VIT Bhopal University | 23bai11254]  
-**GitHub Repository Link:** [Repository URL]  
+**GitHub Repository Link:** [ https://github.com/chitranshisinghal/VoiceGuard]  
 **Target Commit Hash:** [Commit SHA]
 
 ## 1. Problem Definition
